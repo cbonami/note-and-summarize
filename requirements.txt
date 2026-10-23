@@ -1,0 +1,6 @@
+PyAudioWPatch
+faster-whisper
+# PyAV 19 dropped the `metadata_errors` argument that faster-whisper 1.2.1 passes to av.open().
+av<19
+# cuBLAS for GPU transcription on Windows (ctranslate2 bundles cuDNN but not cuBLAS).
+nvidia-cublas-cu12; sys_platform == "win32"

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version; \\(Get-Command python\\).Source; python -m pip install PyAudioWPatch faster-whisper 2>&1 | Select-Object -Last 15)",
+      "PowerShell(python meeting_notes.py --list-devices; python -c \"import ctranslate2; print\\('CUDA devices:', ctranslate2.get_cuda_device_count\\(\\)\\)\")",
+      "PowerShell(python -c \"import pyaudiowpatch as pa; p=pa.PyAudio\\(\\); w=p.get_host_api_info_by_type\\(pa.paWASAPI\\); print\\('default out:', p.get_device_info_by_index\\(w['defaultOutputDevice']\\)['name']\\); print\\('default in :', p.get_device_info_by_index\\(w['defaultInputDevice']\\)['name']\\); p.terminate\\(\\)\")"
+    ]
+  }
+}
